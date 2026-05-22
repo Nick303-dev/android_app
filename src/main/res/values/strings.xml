@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Cassetta5cinf</string>
+    <string name="name_hint">Inserisci nome</string>
+    <string name="saluta_btn">Saluta</string>
+    <string name="greeting">ciao %1$s</string>
+
+    <string name="button_new_activity">skibidi</string>
+    <string name="terza_activity">new activity</string>
+    <string name="vai_a_somma">Vai a Somma</string>
+    <string name="primo_numero_hint">Primo numero</string>
+    <string name="secondo_numero_hint">Secondo numero</string>
+    <string name="risultato_label">Risultato: %1$d</string>
+    <string name="risultato_default">Risultato: 0</string>
+</resources>
